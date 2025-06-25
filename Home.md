@@ -15,3 +15,5 @@ Concepts of relevance
 * [[Build scripts]] for building (and local testing of a build)
     - PowerShell drives most of the build infrastructure
         - makes reproducing issues locally much easier
+* [[Known issues and Workarounds]]
+    - There are some restrictions/limitations in the language, runtime or dependencies used in this repo and this describes how they are dealt with.
