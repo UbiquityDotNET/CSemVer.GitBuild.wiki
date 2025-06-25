@@ -1,4 +1,4 @@
-Welcome to the Ubiquity.NET.Versioning wiki!
+Welcome to the Ubiquity.NET.Versioning repository maintenance wiki!
 
 >[!IMPORTANT]
 This wiki is intended to provide details on the current state of _**building**_ and maintaining the active branch of this repository.
