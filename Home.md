@@ -2,7 +2,7 @@ Welcome to the Ubiquity.NET.Versioning wiki!
 
 >[!IMPORTANT]
 This wiki is intended to provide details on the current state of _**building**_ and maintaining the active branch of this repository.
-It is NOT a source of documentation for how to _**USE**_ the library. For that see the formal [documentation](https://ubiquitydotnet.github.io/CSemVer.GitBuild/)
+It is __****NOT****__ a source of documentation for how to _**USE**_ the library. For that see the formal [documentation](https://ubiquitydotnet.github.io/CSemVer.GitBuild/)
 
 Concepts of relevance
 * [[OneFlow]]
