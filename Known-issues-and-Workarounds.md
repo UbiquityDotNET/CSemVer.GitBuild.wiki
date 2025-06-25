@@ -1,4 +1,3 @@
-# Known Issues
 1) Apparent circular dependency  
     Probably the first and most significant issue that anyone maintaining this repo needs to deal with is the inherent circular dependency for the build
     task assembly itself. It cannot reference itself to provide automated versioning for itself. The means to break this cycle is to manually replicate
