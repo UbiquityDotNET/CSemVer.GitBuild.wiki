@@ -8,10 +8,10 @@ Concepts of relevance
 * [[OneFlow]]
     - This repository follows the one flow model maintaining only a common active branch.
         - The `main` branch is setup to track the latest release so it is easy to get to the source for the most recent release build vs active development which is not yet released.
-* GitHub Actions
+* [[GitHub Actions]]
     - PR and CI builds
         - Test file processing
     - Release builds
-* Build scripts for building (and local testing of a build)
+* [[Build scripts]] for building (and local testing of a build)
     - PowerShell drives most of the build infrastructure
         - makes reproducing issues locally much easier
