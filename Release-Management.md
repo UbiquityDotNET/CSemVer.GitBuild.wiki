@@ -36,6 +36,10 @@ for a final release.
     5) Adjust main branch to refer to the tag of this release
        1) This allows easy access to latest release source via the main branch of the repository.
         1) This triggers the final release build based on that tag
+    6) Creates a GH release in `Draft` form to allow customization
+           1) The release contains the generated NuGet Packages and source as a ZIP file
 4) From the GH site create a PR for the merge back branch from the forked repository to the official `develop` branch.
     1) Resolve any merge conflicts
     2) Complete the PR
+5) From GH official repo publish the release created by the script (see step 3.6)
+    1) This is either a pre-release or set as the latest full release
