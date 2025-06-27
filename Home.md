@@ -17,3 +17,5 @@ Concepts of relevance
         - makes reproducing issues locally much easier
 * [[Known issues and Workarounds]]
     - There are some restrictions/limitations in the language, runtime or dependencies used in this repo and this describes how they are dealt with.
+* [[Release Management]]
+    - Describes the process of release management for this repository
